@@ -1,6 +1,6 @@
 # Polskie wzorce sztucznej polszczyzny
 
-Plik działa wtedy, gdy nie zainstalowano skilla `bralczykuj` ani `miodkuj`. Gdy którykolwiek z nich jest dostępny, wygrywa on przy każdej regule dotyczącej polszczyzny.
+Plik działa wtedy, gdy nie zainstalowano skilla `polonizuj` ani `miodkuj`. Gdy którykolwiek z nich jest dostępny, wygrywa on przy każdej regule dotyczącej polszczyzny.
 
 ## Do usunięcia
 
