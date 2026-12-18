@@ -32,7 +32,7 @@ Run after every edit. Answer each check pass/fail. If any fails, fix the draft a
 20. Formatting follows content: no emoji headings, mid-sentence bold, needless bullets or headers.
 21. Em dashes: none in short copy, at most 1–2 in long copy.
 
-## Polish drafts (when `bralczykuj`/`miodkuj` is not installed)
+## Polish drafts (when `polonizuj`/`miodkuj` is not installed)
 
 22. All checks in `polish.md` → "Polish checks" pass.
 

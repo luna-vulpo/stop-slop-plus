@@ -21,7 +21,7 @@ A Claude Code plugin that edits or audits prose to remove AI tells while keeping
 - **Banned-word list** and lists of often-empty adverbs and phrases.
 - **Seven more patterns:** interpretive metadiscourse, fake-strong verbs, dramatic fragmentation, vague importance without mechanism, plus the portability test, show-don't-tell, and protect-the-specific-fact principles.
 - **Before/after pairs** for every pattern (`examples.md`).
-- **Polish support** (`polish.md`); defers to the `bralczykuj` or `miodkuj` skill when installed.
+- **Polish support** (`polish.md`); defers to the `polonizuj` or `miodkuj` skill when installed.
 - **Intake questions** (missing draft, audience, reader action) and two slash commands.
 
 Vietnamese rules from the original were dropped.

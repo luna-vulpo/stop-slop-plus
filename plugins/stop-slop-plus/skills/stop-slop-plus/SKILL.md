@@ -28,7 +28,7 @@ Does not handle:
 ## Language routing
 
 - **English:** apply this file, `examples.md`, and `eval.md`.
-- **Polish:** if the `bralczykuj` or `miodkuj` skill is installed, load it and follow it; it wins on Polish-specific rules. Otherwise apply this file plus `polish.md`.
+- **Polish:** if the `polonizuj` or `miodkuj` skill is installed, load it and follow it; it wins on Polish-specific rules. Otherwise apply this file plus `polish.md`.
 - **Mixed:** edit each part by its own language rules. Never translate unless asked.
 
 ## Choose the mode
